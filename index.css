@@ -1,0 +1,18 @@
+/* Custom styles to enhance Bootstrap layout */
+body {
+  font-family: 'Segoe UI', sans-serif;
+}
+
+#taskList li {
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+#taskList li:hover {
+  background-color: #74b3e6;
+}
+
+.strike {
+  text-decoration: line-through;
+  color: #6c757d;
+}
